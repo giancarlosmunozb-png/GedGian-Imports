@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GedGian Imports | Importaciones Navideñas</title>
+
+  <!-- Tailwind CSS (uso directo tipo Dreamweaver) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body { background:#eef6ff; font-family: Arial, Helvetica, sans-serif; }
+    .marca-agua{
+      position:fixed; inset:0; display:flex; justify-content:center; align-items:center;
+      font-size:4rem; color:rgba(0,0,0,.04); transform:rotate(-25deg); pointer-events:none;
+    }
+  </style>
+</head>
+
+<body>
+<div class="marca-agua">GedGian Imports</div>
+
+<!-- BARRA SUPERIOR -->
+<div class="bg-blue-900 text-white text-sm flex justify-between px-4 py-2">
+  <span>📞 924 425 149</span>
+  <span>📧 gedgianimports@gmail.com</span>
+</div>
+
+<!-- MENU -->
+<nav class="bg-white shadow sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-3">
+    <div class="flex items-center gap-3">
+      <img src="LOGO/logo.png" class="h-36" alt="logo">
+      <strong class="text-blue-700 text-xl">GedGian Imports</strong>
+    </div>
+    <ul class="hidden md:flex gap-6 font-semibold">
+      <li><a href="Inicio.html" class="hover:text-red-600">Inicio</a></li>
+      <li><a href="Nosotros.html" class="hover:text-red-600">Nosotros</a></li>
+      <li><a href="Productos.html" class="hover:text-red-600">Productos</a></li>
+      <li><a href="Ubicacion.html" class="hover:text-red-600">Ubicacion</a></li>
+      <li><a href="Contacto.html" class="bg-blue-600 text-white px-3 py-1 rounded">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<!-- UBICACIÓN / ALMACÉN -->
+<section id="ubicacion" class="max-w-7xl mx-auto py-16 px-4">
+  
+  <h2 class="text-3xl font-bold text-blue-700 text-center mb-6">
+    Nuestro Almacén
+  </h2>
+
+  <p class="text-center text-gray-700 max-w-2xl mx-auto mb-10">
+    Contamos con un almacén ubicado en la ciudad de Lima, destinado
+    exclusivamente para el <strong>recojo de productos</strong>.
+    Por el momento no contamos con atención en tienda física,
+    pero estamos trabajando para brindarte una mejor experiencia.
+  </p>
+
+  <div class="grid md:grid-cols-2 gap-8 items-center">
+    
+    <!-- TEXTO -->
+    <div class="bg-white shadow rounded-lg p-6 text-center md:text-left">
+      <h3 class="text-xl font-bold text-blue-600 mb-3">
+        📦 Almacén GedGian Imports
+      </h3>
+      <p class="text-gray-700 mb-2">
+        📍 <strong>Ubicación:</strong> Cercado de Lima, Lima – Perú
+      </p>
+      <p class="text-gray-700 mb-4">
+        🕒 <strong>Horario de recojo:</strong><br>
+        Lunes a Sábado: 9:00 a.m. – 6:00 p.m.
+      </p>
+      <p class="text-sm text-gray-500">
+        *El recojo se realiza previa coordinación por WhatsApp o llamada.*
+      </p>
+    </div>
+
+    <!-- MAPA -->
+    <div class="rounded-lg overflow-hidden shadow">
+      <iframe
+        src="https://www.google.com/maps?q=Cercado+de+Lima&output=embed"
+        width="100%"
+        height="320"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- CONTACTO -->
+<section id="contacto" class="bg-blue-900 text-white text-center py-8 mt-16">
+  <p>📞 924 425 149 | 📧 gedgianimports@gmail.com</p>
+  <p>Facebook • WhatsApp • Instagram</p>
+</section>
+
+</body>
+</html>
+
+</section>
